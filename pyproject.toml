@@ -5,7 +5,8 @@ build-backend = "hatchling.build"
 [project]
 name = "langchain-sendblue"
 version = "0.1.0"
-description = "Official Sendblue messaging tools for LangChain and LangGraph"
+description = "Official Sendblue iMessage, RCS, and SMS text messaging tools for LangChain and LangGraph"
+keywords = ["sendblue", "imessage", "rcs", "sms", "text-messaging", "texting", "messaging", "langchain", "langgraph"]
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
