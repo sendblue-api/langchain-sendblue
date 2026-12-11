@@ -1,6 +1,6 @@
 # langchain-sendblue
 
-Official Sendblue tools for LangChain and LangGraph. Read sending lines, recent messages, and delivery status; optionally enable one-to-one text sending.
+Official Sendblue **iMessage, RCS, and SMS text messaging** tools for LangChain and LangGraph. Read sending lines, recent messages, and delivery status; optionally enable one-to-one text messaging.
 
 ## Install
 
